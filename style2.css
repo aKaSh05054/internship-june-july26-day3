@@ -1,0 +1,92 @@
+body{
+    background: beige;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+.top{
+    color: black;
+
+}
+.main{
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.subtop{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.section-title{
+    color: darkblue;
+    padding: 10px;
+    border-radius: 8px;
+    width: 50%;
+}
+
+.intro,
+.education,
+.project-desc,
+.intern-desc,
+.future-goals{
+    color: #000;
+    padding: 10px;
+    border-radius: 8px;
+    width: 80%;
+}
+
+.prof-pic{
+    width: 220px;
+    height: 260px;
+    border: solid;
+    border-radius: 15px;
+}
+
+.info-table{
+    border-collapse: collapse;
+    width: 60%;
+    background-color: lightpink;
+}
+
+.info-table td{
+    border: 2px solid #6366f1;
+    padding: 10px;
+}
+
+.skills-list{
+    width: 30%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.project-title{
+    color: #dc2626;
+}
+
+.intern-title{
+    color: #7c3aed;
+}
+
+.achievement-list{
+    width: 40%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.hobby-list{
+    width: 40%;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    color:blue;
+    text-decoration: underline;
+}
+
